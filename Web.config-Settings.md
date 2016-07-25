@@ -48,6 +48,12 @@ Refer to the [Elasticsearch documentation](https://www.elastic.co/guide/en/elast
 
 
 ## ExcludeFromIndexPropertyAlias
-This value is the alias of an Umbraco boolean (True/False) property on the node being indexed, this property is checked to determine whether the node in question should be passed to the indexer or skipped.  The default value for this alias is: **umbElasticsearchExcludeFromIndex**
+This value is the alias of an Umbraco boolean (True/False) property on the node being indexed, this property is checked to determine whether the node in question should be passed to the indexer or skipped.  The default value for this alias is: **umbElasticsearchExcludeFromIndex** and can be updated as follows:
+
+```xml
+<appSettings>
+ <add key="umbElasticsearch:AdditionalData:ExcludeFromIndexPropertyAlias" value="hideFromSearch" />
+</appSettings>
+```
 
 
