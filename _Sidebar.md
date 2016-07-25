@@ -7,6 +7,7 @@
   - [Configure Index Creation Strategy](Index-Creation-Strategy)
 
 ### Appendix
+- [What is an Indexing Service?](indexing-services)
 - [Glossary of Terms](glossary-of-terms)
 
 ### Advanced
