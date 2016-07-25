@@ -26,7 +26,7 @@ public class ArticleDocument : IUmbracoDocument
 }
 ```
 
-Then create your index service and implement the ```Create``` method to supply your custom logic that describes how to transform a dtArticle node into a ```ArticleDocument``` for indexing.  The ```Id``` and ```Url``` properties are set automatically.
+Then create your index service and implement the ```Create``` method to supply your custom logic that describes how to transform a dtArticle node into a ```ArticleDocument``` for indexing.  The ```Id``` and ```Url``` properties are set automatically but can be customised via ```UrlFor``` and ```IdFor``` overrides.
 
 ```c#
 public class ArticleContentIndexService : ContentIndexService<ArticleDocument>
