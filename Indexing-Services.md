@@ -13,6 +13,8 @@ Lets show an example:
 
 ## ArticleContentIndexService
 
+Create the POCO and decorate it with a NEST attribute to determine what document type it relates to, in this case **dtArticle** is the document type created within Umbraco.
+
 ```c#
 [ElasticType(Name = "dtArticle", IdProperty = "Id")]
 public class ArticleDocument : IUmbracoDocument
@@ -22,7 +24,11 @@ public class ArticleDocument : IUmbracoDocument
     public string Summary { get; set; }
     public string Url { get; set; }
 }
+```
 
+Then create your index service and implement the ```Create``` method to supply your custom logic that describes how to transform a dtArticle node into a ```ArticleDocument``` for indexing.  The ```Id``` and ```Url``` properties are set automatically.
+
+```c#
 public class ArticleContentIndexService : ContentIndexService<ArticleDocument>
 {
     protected override void Create(ArticleDocument doc, IContent content)
