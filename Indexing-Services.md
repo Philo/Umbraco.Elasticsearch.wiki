@@ -4,3 +4,33 @@ An index service describes the relationship between an Umbraco document type (Co
 
 There are 2 specific types of indexing services, one is defined for dealing with content nodes, the other specific to media nodes, while they both share very similar functions, they work on different underlying Umbraco types (IContent and IMedia).
 
+It is the role of you to create indexing services for each of your content and media types you wish to index, each type (content or media) requires the following to be created:
+
+* An indexing service derived from either ```ContentIndexService``` or ```MediaIndexService```
+* A POCO class describing the Elasticsearch document implementing the ```[IUmbracoDocument](https://github.com/Philo/Umbraco.Elasticsearch/blob/master/src/Umbraco.Elasticsearch.Core/IUmbracoDocument.cs)``` interface
+
+Lets show an example:
+
+## ArticleContentIndexService
+
+```c#
+[ElasticType(Name = "dtArticle", IdProperty = "Id")]
+public class ArticleDocument : IUmbracoDocument
+{
+    public string Id { get; set; }
+    public string Url { get; set; }
+}
+
+public class ArticleContentIndexService : ContentIndexService<ArticleDocument>
+{
+    protected override void Create(ArticleDocument doc, IContent content)
+    {
+        doc.Title = content.Name;
+        doc.Summary = content.GetValue<string>("summary");
+    }
+
+    public ArticleContentIndexService(IElasticClient client, UmbracoContext umbracoContext) : base(client, umbracoContext)
+    {
+    }
+}
+```
