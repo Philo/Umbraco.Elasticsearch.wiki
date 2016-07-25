@@ -25,4 +25,4 @@
 
 ### Advanced
 - Custom configuration
-- Advanced Indexing Services
+- [Advanced Indexing Services](advanced-indexing-services)
