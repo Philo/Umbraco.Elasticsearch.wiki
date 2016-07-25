@@ -10,4 +10,4 @@ This will install both the UI package (Umbraco.Elasticsearch) and the core libra
 
 **Umbraco.Elasticsearch** takes a dependencies on the Full _UmbracoCMS_ package, while **Umbraco.Elasticsearch.Core** only depends on the _UmbracoCMS.Core_ package.  This means if you have a solution with multiple projects you can take a dependency on the **Umbraco.Elasticsearch.Core** package in all your non-web projects and avoid pulling in unnecessary plugin files.
 
-Once installed you will have to [configure](#configuration) the integration
+Once installed you will have to [configure](configuration) the integration
