@@ -8,4 +8,4 @@ Umbraco.Elasticsearch is *not* an _"install and forget"_ solution, to use it wil
   * Define indexing document mappings via either the NEST attributes or the ```IElasticClient```
   * Write search queries using the NEST fluent DSL within the [Nest-Searchify](https://github.com/stormid/Nest-Searchify) library wrapper
 
-Installing Umbraco.Elasticsearch does not instantly give you full-text search over your CMS content.
+Installing Umbraco.Elasticsearch does not instantly give you full-text search over your CMS content, you will need to review the sample project or read the documentation to learn how to get up and running.
