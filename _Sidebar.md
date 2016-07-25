@@ -6,3 +6,5 @@
   - [Configure Index Creation Strategy](Index-Creation-Strategy)
 
 ### Advanced
+- Custom configuration
+- Advanced Indexing Services
