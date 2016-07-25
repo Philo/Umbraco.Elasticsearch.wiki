@@ -17,7 +17,7 @@
 - [What is an Indexing Service?](indexing-services)
   - [Content Indexing](indexing-services#content)
   - [Media Indexing](indexing-services#media)
-- [Excluding nodes from the Index](excluding-nodes-from-the-index)
+- [Excluding nodes from the index](indexing-services#excluding-nodes-from-the-index)
 - [Glossary of Terms](glossary-of-terms)
 
 ### FAQ
