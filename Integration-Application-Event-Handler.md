@@ -15,12 +15,12 @@ public class UmbracoElasticsearchStartup : SearchApplicationEventHandler
 {
   protected override IElasticsearchIndexCreationStrategy GetIndexCreationStrategy(IElasticClient client)
   {
-    // return an instance of an ElasticsearchIndexCreationStrategy
+    return new UmbracoElasticsearchIndexCreationStrategy(client);
   }
 
   protected override IEnumerable<IContentIndexService> RegisterContentIndexingServices()
   {
-    return Enumerable.Empty<IContentIndexService>();
+    yield return new ArticleContentIndexService();
   }
 
   protected override IEnumerable<IMediaIndexService> RegisterMediaIndexingServices()
