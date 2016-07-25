@@ -13,7 +13,7 @@
 - [Activating an Index](activating-an-index)
 
 ### Appendix
-- [What is an ```ElasticsearchIndexCreationStrategy```](what-is-an-elasticsearchindexcreationstrategy)
+- [ElasticsearchIndexCreationStrategy?](what-is-an-elasticsearchindexcreationstrategy)
 - [What is an Indexing Service?](indexing-services)
   - [Content Indexing](indexing-services#content)
   - [Media Indexing](indexing-services#media)
