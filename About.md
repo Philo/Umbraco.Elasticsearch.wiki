@@ -1,8 +1,3 @@
-
-Integration of Elasticsearch as a search platform for Umbraco v7.3+
-
-# Primer
-
 Umbraco.Elasticsearch is an Umbraco plugin designed to integrate your CMS with Elasticsearch.  It is *not* designed to replace any built-in search features of Umbraco (Examine) and instead provides an independent point of search integration in which your CMS acts as the data source to your search index.  
 
 Umbraco.Elasticsearch is *not* an _"install and forget"_ solution, to use it will be expected to have knowledge of the following:
