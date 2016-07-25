@@ -1,6 +1,6 @@
 Firstly see the information in [What is an Elasticsearch Index Creation Strategy](what-is-an-elasticsearchindexcreationstrategy).
 
-Once you have called your strategy you can [add it](Integration-Application-Event-Handler) to your ```SearchApplicationEventHandler```.  Then when you ask for a new index to be created Umbraco.Elasticsearch will retrieve your index creation strategy to form the basis of the new index.
+Once you have called your strategy you can [add it](Integration-Application-Event-Handler) to your ```SearchApplicationEventHandler```.  Then when you ask for a new index to be created **Umbraco.Elasticsearch** will retrieve your index creation strategy to form the basis of the new index.
 
 ## Supporting zero-downtime indexing
 
