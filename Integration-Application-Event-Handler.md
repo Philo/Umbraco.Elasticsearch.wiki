@@ -8,7 +8,7 @@ These events will trigger Elasticsearch indexing actions for configured content 
 You create a new class and derive it from the ```SearchApplictionEventHandler```, where you will be required to implement a number of methods that describe:
 
 * how you want your search index to be created via an [```ElasticsearchIndexCreationStrategy```](what-is-an-elasticsearchindexcreationstrategy)
-* which nodes you want to be indexed via an [indexing service](what-is-an-indexing-service)
+* which nodes you want to be indexed via an [indexing service](indexing-services)
 
 ```c#
 public class UmbracoElasticsearchStartup : SearchApplicationEventHandler
