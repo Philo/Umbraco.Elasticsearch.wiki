@@ -1,6 +1,6 @@
 Once installed for the first time via NuGet you will need to perform a number of configuration tasks.
 
-1. [Update]() the ```Web.config``` settings to configure your Elasticsearch endpoint
+1. [Update](Web.config-Settings) the ```Web.config``` settings to configure your Elasticsearch endpoint
 2. [Create]() a SearchApplicationEventHandler for your application
 3. [Configure]() your Elasticsearch index creation strategy
 
