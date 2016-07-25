@@ -6,7 +6,7 @@ There are 2 specific types of indexing services, one is defined for dealing with
 
 It is the role of you to create indexing services for each of your content and media types you wish to index, each type (content or media) requires the following to be created:
 
-* An indexing service derived from either [```ContentIndexService```](https://github.com/Philo/Umbraco.Elasticsearch/blob/master/src/Umbraco.Elasticsearch.Core/Content/Impl/ContentIndexService.cs) or [```MediaIndexService```](https://github.com/Philo/Umbraco.Elasticsearch/blob/master/src/Umbraco.Elasticsearch.Core/Media/Impl/MediaIndexService.cs)
+* An indexing service implementing either [```IContentIndexService```](https://github.com/Philo/Umbraco.Elasticsearch/blob/master/src/Umbraco.Elasticsearch.Core/Content/IContentIndexService.cs) or [```MediaIndexService```](https://github.com/Philo/Umbraco.Elasticsearch/blob/master/src/Umbraco.Elasticsearch.Core/Media/IMediaIndexService.cs).  I would recommend deriving from ```ContentIndexService``` and ```MediaIndexService``` instead of the interfaces)
 * A POCO class describing the Elasticsearch document implementing the [```IUmbracoDocument```](https://github.com/Philo/Umbraco.Elasticsearch/blob/master/src/Umbraco.Elasticsearch.Core/IUmbracoDocument.cs) interface
 
 Lets show an example:
