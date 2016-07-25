@@ -52,4 +52,14 @@ By default each indexing service will use the default node exclusion logic for e
 
 1. Read the value of the [ExcludeFromIndexPropertyAlias](https://github.com/Philo/Umbraco.Elasticsearch/wiki/Web.config-Settings#excludefromindexpropertyalias) configuration setting, this will be a property alias.
 2. if the node does not have a property with that alias, the node is indexed
-3. if the node does have a property with that alias, read the property value, if ```True``` then do not index
+* if the node does have a property with that alias, read the property value, if ```True``` then do not index
+
+## Custom node exclusion logic
+It is possible to provide custom logic to the indexing service to determine whether a particular node should be indexed or not.  This is done by overriding the ```IsExcludedFromIndex``` method.
+
+```c#
+public virtual bool IsExcludedFromIndex(IContent entity)
+{
+  return entity.PublishDate < DateTime.UtcNow.Subtract(TimeSpan.FromHours(24)); 
+}
+```
