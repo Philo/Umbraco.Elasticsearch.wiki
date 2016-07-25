@@ -1,6 +1,6 @@
 * [Home](home)
   * [Installation](installation)
   * [Configuration](configuration)
-    * [Updating the Web.config]()
+    * [Updating the Web.config](Web.config-Settings)
     * [Create Integration Handler]()
     * [Configure Index Creation Strategy]()
