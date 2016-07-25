@@ -44,4 +44,12 @@ public class ArticleContentIndexService : ContentIndexService<ArticleDocument>
 }
 ```
 
-This indexing service can now be [registered](Integration-Application-Event-Handler) within the ```SearchApplicationEventHandler```
+This indexing service can now be [registered](Integration-Application-Event-Handler) within the ```SearchApplicationEventHandler```.
+
+## Excluding nodes from the index
+
+By default each indexing service will use the default node exclusion logic for each node as it passes through:
+
+1. Read the value of the [ExcludeFromIndexPropertyAlias](https://github.com/Philo/Umbraco.Elasticsearch/wiki/Web.config-Settings#excludefromindexpropertyalias) configuration setting, this will be a property alias.
+2. if the node does not have a property with that alias, the node is indexed
+3. if the node does have a property with that alias, read the property value, if ```True``` then do not index
