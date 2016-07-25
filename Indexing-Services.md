@@ -43,3 +43,5 @@ public class ArticleContentIndexService : ContentIndexService<ArticleDocument>
     }
 }
 ```
+
+This indexing service can now be registered within the ```SearchApplicationEventHandler```
