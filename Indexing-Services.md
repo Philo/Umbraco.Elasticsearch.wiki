@@ -63,3 +63,7 @@ public virtual bool IsExcludedFromIndex(IContent entity)
   return entity.PublishDate < DateTime.UtcNow.Subtract(TimeSpan.FromHours(24)); 
 }
 ```
+
+## Advanced Indexing services
+
+Advanced indexing service features are explained in a separate [section](advanced-indexing-services)
