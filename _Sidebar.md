@@ -6,12 +6,21 @@
   - [Create Integration Handler](Integration-Application-Event-Handler)
   - [Configure Index Creation Strategy](Index-Creation-Strategy)
 
+### Managing your Index from Umbraco
+- [About the management interface](about-the-management-ui)
+- [Adding an Index](adding-an-index)
+- [Building an Index](building-an-index)
+- [Activating an Index](activating-an-index)
+
 ### Appendix
 - [What is an Indexing Service?](indexing-services)
   - [Content Indexing](indexing-services#content)
   - [Media Indexing](indexing-services#media)
 - [Excluding nodes from the Index](excluding-nodes-from-the-index)
 - [Glossary of Terms](glossary-of-terms)
+
+### FAQ
+- [FAQ](faq)
 
 ### Advanced
 - Custom configuration
