@@ -8,6 +8,9 @@
 
 ### Appendix
 - [What is an Indexing Service?](indexing-services)
+  - [Content Indexing](indexing-services#content)
+  - [Media Indexing](indexing-services#media)
+- [Excluding Content from the Index](excluding-from-index)
 - [Glossary of Terms](glossary-of-terms)
 
 ### Advanced
