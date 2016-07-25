@@ -56,4 +56,6 @@ This value is the alias of an Umbraco boolean (True/False) property on the node 
 </appSettings>
 ```
 
+# Overriding the configuration settings
+It is possible to fully override and customise the configuration settings, however this is an advanced feature and will be described in a separate page.  Using this technique you can customise where your configuration settings are stored, perhaps moving them into a database table, into cloud services or retrieved via remote API calls.
 
