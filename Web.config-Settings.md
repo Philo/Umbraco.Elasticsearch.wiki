@@ -55,6 +55,14 @@ This value is the alias of an Umbraco boolean (True/False) property on the node 
  <add key="umbElasticsearch:AdditionalData:ExcludeFromIndexPropertyAlias" value="hideFromSearch" />
 </appSettings>
 ```
+## EnableNodeLevelReIndex
+This value is a boolean flag that defaults to `false`.  When set to `true` will enable a right click context menu item that allows an individual content item to be re-indexed.  This option will only appear for document types with a configured `IndexService` (either content or media)
+
+```xml
+<appSettings>
+  <add key="umbElasticsearch:AdditionalData:EnableNodeLevelReIndex" value="true" />
+</appSettings>
+```
 
 # Overriding the configuration settings
 It is possible to fully override and customise the configuration settings, however this is an advanced feature and will be described in a separate page.  Using this technique you can customise where your configuration settings are stored, perhaps moving them into a database table, into cloud services or retrieved via remote API calls.
