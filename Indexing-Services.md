@@ -16,7 +16,7 @@ Lets show an example:
 Create the POCO and decorate it with a NEST attribute to determine what document type it relates to, in this case **dtArticle** is the document type created within Umbraco.
 
 ```c#
-[ElasticType(Name = "dtArticle", IdProperty = "Id")]
+[ElasticsearchType(Name = "dtArticle", IdProperty = "Id")]
 public class ArticleDocument : IUmbracoDocument
 {
     public string Id { get; set; }
